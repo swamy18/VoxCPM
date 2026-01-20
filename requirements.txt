@@ -1,0 +1,31 @@
+# VoxCPM Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Deep Learning Framework
+torch>=2.0.0
+torchaudio>=2.0.0
+torchcodec
+
+# Model and Language Processing
+transformers>=4.36.2
+einops>=0.6.0
+
+# UI and Web Interface
+gradio>=4.0.0
+
+# Model Downloads and Hub Integration
+huggingface-hub>=0.20.0
+modelscope>=1.22.0
+
+# Data Processing and Configuration
+pydantic>=2.0.0
+numpy>=1.20.0
+soundfile>=0.12.0
+
+# Audio Processing Tools
+wetext>=0.1.0
+faster-whisper
+
+# Additional Components
+spaces
+funasr
